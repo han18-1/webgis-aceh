@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebGIS Padi Aceh</title>
+
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+
+    <div class="container nav-flex">
+
+        <div class="logo">
+            <img src="img/logo.png">
+            <span>WEBGIS PADI ACEH</span>
+        </div>
+
+        <ul class="menu">
+            <li><a href="#hero" class="active">Beranda</a></li>
+            <li><a href="#sumber">Sumber Data</a></li>
+            <li><a href="#about">Tentang</a></li>
+        </ul>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+<section id="hero">
+
+    <div class="container hero-grid">
+
+        <div class="hero-text">
+
+            <h1>
+                WebGIS Sebaran Padi<br>
+                Provinsi Aceh
+            </h1>
+
+            <p>
+                Sistem informasi geografis berbasis web untuk
+                analisis sebaran luas panen, produksi, dan produktivitas padi
+                secara spasial dan temporal.
+                 WebGIS ini dikembangkan sebagai media visualisasi
+                 data pertanian padi berbasis spasial untuk mendukung
+                 analisis dan pengambilan keputusan di sektor pertanian.
+            </p>
+
+            <a href="map.html" class="btn-primary">
+                Buka Peta Interaktif
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SUMBER DATA -->
+<section id="sumber">
+
+    <div class="container">
+
+        <h2>Sumber Data</h2>
+
+        <div class="sumber-box">
+
+            <div class="sumber-card">
+
+                <div class="icon">🏢</div>
+
+                <h3>Badan Pusat Statistik Provinsi Aceh</h3>
+
+                <p>
+                    Data luas panen, produksi, dan produktivitas padi
+                    diperoleh dari publikasi resmi BPS Provinsi Aceh.
+                </p>
+
+                <a href="https://aceh.bps.go.id/id/pressrelease" target="_blank">
+                    Kunjungi Website
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================
+ABOUT / PEMBUAT
+===================== -->
+<section id="about">
+
+    <div class="container">
+
+        <h2>Tentang Kami</h2>
+
+        <div class="team-grid">
+
+            <!-- CARD 1 -->
+            <div class="team-card">
+                <img src="img/raihan1.jpg">
+                <h3>Muhammad Raihan, S.TP.</h3>
+                <p>Mahasiswa Pascasarjana Teknik Pertanian dan Biosistem<br>IPB University</p>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="team-card">
+                <img src="img/dosen1.jpg">
+                <h3>Dr. Liyantono, S.T.P., M.Agr.</h3>
+                <p>Dosen Pengampu Mata Kuliah Sistem Informasi Geografis untuk Teknik Pertanian dan Biosistem</p>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="team-card">
+                <img src="img/dosen2.jpg">
+                <h3>Dr. Ir. Mohamad Solahudin, M.Si.</h3>
+                <p>Dosen Pengampu Mata Kuliah Sistem Informasi Geografis untuk Teknik Pertanian dan Biosistem</p>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="team-card">
+                <img src="img/dosen3.jpg">
+                <h3>Ir. Supriyanto, S.TP., M.Kom., Ph.D.</h3>
+                <p>Dosen Pengampu Mata Kuliah Sistem Informasi Geografis untuk Teknik Pertanian dan Biosistem</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <p>
+        © 2026 WebGIS Padi Aceh
+    </p>
+
+</footer>
+
+<script>
+window.addEventListener("scroll", function(){
+
+    var navbar = document.getElementById("navbar");
+
+    if (window.scrollY > 50) {
+
+        navbar.classList.add("scrolled");
+
+    } else {
+
+        navbar.classList.remove("scrolled");
+
+    }
+
+});
+</script>
+
+</body>
+</html>

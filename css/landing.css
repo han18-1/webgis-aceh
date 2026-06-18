@@ -1,0 +1,603 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* =====================
+NAVBAR FORMAL / INSTANSI
+===================== */
+
+#navbar {
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    z-index: 999;
+
+    background: #0d47a1;
+
+    border-bottom: 3px solid #ffcc00;
+
+}
+
+
+/* layout */
+
+.nav-flex {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    height: 65px;
+
+}
+
+
+/* =====================
+LOGO
+===================== */
+
+.logo {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: white;
+
+    font-weight: bold;
+
+    font-size: 25px;
+
+}
+
+.logo img {
+
+    height: 50px;
+
+}
+
+
+/* =====================
+MENU
+===================== */
+
+.menu {
+
+    list-style: none;
+
+    display: flex;
+
+    gap: 25px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* link */
+
+.menu a {
+
+    text-decoration: none;
+
+    color: white;
+
+    font-size: 14px;
+
+    padding: 6px 10px;
+
+    border-radius: 4px;
+
+    transition: 0.25s;
+
+}
+
+
+/* hover */
+
+.menu a:hover {
+
+    background: rgba(255,255,255,0.15);
+
+}
+
+
+/* active (yang lagi dibuka) */
+
+.menu a.active {
+
+    background: #ffcc00;
+
+    color: #0d47a1;
+
+    font-weight: bold;
+
+}
+
+/* =====================
+HERO
+===================== */
+
+#hero {
+
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.034),
+            rgba(0, 0, 0, 0.315)
+        ),
+        url("../img/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+}
+
+
+.hero-grid {
+    display: grid;
+    place-items: center;   /* INI KUNCI CENTER */
+    grid-template-columns: 1fr;
+}
+
+
+.hero-text h1 {
+    font-size: 38px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.hero-text p {
+    max-width: 500px;
+}
+
+/* tombol */
+
+.btn-primary {
+
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 12px 22px;
+
+    background: linear-gradient(
+        90deg,
+        #1976d2,
+        #42a5f5
+    );
+
+    color: white;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+}
+
+.btn-primary:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+
+}
+
+/* =====================
+SECTION
+===================== */
+
+section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+h2 {
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* =====================
+FITUR GRID
+===================== */
+
+.fitur-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+/* =====================
+ABOUT
+===================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 200px;
+    align-items: center;
+    gap: 30px;
+}
+
+.about-grid img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* =====================
+FOOTER
+===================== */
+
+footer {
+    background: #0d47a1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: bold;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.hero-text h1 {
+
+    font-size: 38px;
+
+    font-weight: bold;
+
+    color: #ffffff;
+
+}
+
+.hero-text p {
+
+    color: #e0e0e0;
+
+    max-width: 500px;
+
+}
+
+.hero-grid {
+    padding-top: 60px;
+}
+
+/* =====================
+TEAM / PEMBUAT PREMIUM
+===================== */
+
+#about {
+
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.034),
+            rgba(0, 0, 0, 0.315)
+        ),
+        url("../img/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+}
+
+/* grid */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 20px;
+}
+
+/* card */
+
+.team-card {
+
+    background: #146eff;
+
+    border-radius: 20px;
+
+    padding: 20px;
+
+    text-align: center;
+
+    color: white;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+
+    transition: 0.3s;
+
+}
+
+/* hover effect */
+
+.team-card:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* foto */
+
+.team-card img {
+
+    width: 100%;
+
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    margin-bottom: 5px;
+
+}
+
+/* nama */
+
+.team-card h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+/* deskripsi */
+
+.team-card p {
+    font-size: 13px;
+    color: #e0e0e0;
+}
+
+@media (max-width: 900px) {
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+section {
+
+    height: 100vh;              /* full 1 layar */
+    
+    display: flex;
+    
+    align-items: center;        /* vertical center */
+    
+    justify-content: center;    /* horizontal center */
+
+    padding: 80px 20px 20px;    /* kasih jarak dari navbar */
+
+    box-sizing: border-box;
+
+}
+
+/* =====================
+FITUR PREMIUM
+===================== */
+
+#fitur {
+
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.034),
+            rgba(0, 0, 0, 0.315)
+        ),
+        url("../img/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    color: white;
+
+}
+
+.fitur-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* card */
+
+.fitur-card {
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+
+    transition: 0.3s;
+
+    border-top: 4px solid #1976d2;
+
+}
+
+.fitur-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* icon */
+
+.fitur-card .icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+/* judul */
+
+.fitur-card h3 {
+    margin-bottom: 8px;
+    color: #0d47a1;
+}
+
+/* deskripsi */
+
+.fitur-card p {
+    font-size: 13px;
+    color: #555;
+}
+
+/* =====================
+SUMBER DATA PREMIUM
+===================== */
+
+#sumber {
+
+
+    height: 100vh;
+
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.034),
+            rgba(0, 0, 0, 0.315)
+        ),
+        url("../img/bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    color: rgb(2, 0, 0);
+
+}
+
+.sumber-box {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.sumber-card {
+
+    width: 400px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+
+    transition: 0.3s;
+
+}
+
+.sumber-card:hover {
+    transform: scale(1.03);
+}
+
+/* icon */
+
+.sumber-card .icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* judul */
+
+.sumber-card h3 {
+    color: #0d47a1;
+}
+
+/* link */
+
+.sumber-card a {
+
+    display: inline-block;
+
+    margin-top: 10px;
+
+    padding: 8px 15px;
+
+    background: #1976d2;
+
+    color: white;
+
+    border-radius: 5px;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+}
+
+.sumber-card a:hover {
+    background: #ff9800;
+}
+
+@media (max-width: 900px) {
+
+    .fitur-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+

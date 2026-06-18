@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>WebGIS Padi Aceh</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="lib/leaflet/leaflet.css" />
+
+    <link rel="stylesheet" href="lib/leaflet/leaflet-search/leaflet-search.css">
+
+    <!-- CSS sendiri -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<div id="header">
+
+<div id="judul">
+
+    <img src="img/logo.png" class="logo">
+
+    WEBGIS Sebaran Luas Panen, Produksi dan Produktivitas Padi Provinsi Aceh
+
+</div>
+
+<div id="panel">
+
+    <div id="panelTahun">
+
+        <span class="txt">Tahun</span>
+
+        <span id="tahunLabel">2021</span>
+
+        <input
+            type="range"
+            id="tahunSlider"
+            min="2021"
+            max="2025"
+            step="1"
+            value="2021"
+        >
+
+    </div>
+
+
+</div>
+
+<button id="btnGrafik">Grafik</button>
+
+    
+<div id="koordinat">Lat: 0 | Lng: 0</div>
+</div>
+
+<div id="map"></div>
+<div id="modalGrafik">
+
+    <div id="boxGrafik">
+
+        <div id="closeGrafik">X</div>
+
+<div id="kontrolGrafik">
+
+    Variabel :
+
+    <select id="pilihVariabel">
+
+        <option value="LUAS_PANEN">
+            Luas Panen
+        </option>
+
+        <option value="PRODUKSI">
+            Produksi
+        </option>
+
+        <option value="PRODUKTIVITAS">
+            Produktivitas
+        </option>
+
+    </select>
+
+
+    Tahun :
+
+    <select id="pilihTahunGrafik">
+
+        <option value="2021">2021</option>
+        <option value="2022">2022</option>
+        <option value="2023">2023</option>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+
+    </select>
+
+</div>
+
+        <canvas id="chartPadi"></canvas>
+
+    </div>
+
+</div>
+
+    <!-- Leaflet JS -->
+    <script src="lib/leaflet/leaflet.js"></script>
+
+    <script src="lib/leaflet/leaflet-search/leaflet-search.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="https://unpkg.com/@turf/turf@6/turf.min.js"></script>
+    
+    <!-- Script sendiri -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
